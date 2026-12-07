@@ -107,7 +107,10 @@ export function Projects() {
                       ? "pointer-events-none"
                       : "cursor-pointer"
                   }`}
-                  style={{ backfaceVisibility: "hidden" }}
+                  style={{
+                    backfaceVisibility: "hidden",
+                    transform: "rotateY(0deg)",
+                  }}
                   aria-hidden={flipped.includes(index)}
                   inert={flipped.includes(index)}
                 >
